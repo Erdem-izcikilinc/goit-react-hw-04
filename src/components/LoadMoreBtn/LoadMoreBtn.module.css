@@ -1,0 +1,18 @@
+.btnWrapper {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  background-color: #04519e;
+  color: white;
+  cursor: pointer;
+}
+.button:hover {
+  background-color: #0d6efd;
+}

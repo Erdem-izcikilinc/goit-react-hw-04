@@ -1,0 +1,43 @@
+.header {
+  background-color: #04519e;
+  padding: 15px 0;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+}
+
+.inputWrapper {
+  position: relative;
+  width: 400px;
+}
+
+.iconBtn {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.icon {
+  color: #555;
+  font-size: 16px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 10px 10px 35px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #04519e;
+}
